@@ -1,0 +1,6 @@
+Welcome to the QChat wiki!
+
+How to install:
+
+1. Upload all files (where you want to install this chat service. example: in your public_html Folder)
+2. Open Browser and Go to the URL (http://yoursite.com/where_you_uploaded_Files/install/)
